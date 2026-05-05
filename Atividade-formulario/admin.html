@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Admin</title>
+  </head>
+
+  <body>
+    <header>
+      <ul>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="tempo.html">Tempo</a></li>
+        <li><a href="grafico.html">Gráfico</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <input type="text" id="input-nome" placeholder="Digite seu nome">
+      <input type="text" id="input-turma" placeholder="Digite sua turma">
+      <input type="file" id="input-foto">
+
+      <button onclick="SalvarAluno()">Salvar</button>
+
+      <h2>Lista de Alunos</h2>
+      <div id="lista"></div>
+    </main>
+
+    <script src="./crud.js"></script>
+  </body>
+</html>
